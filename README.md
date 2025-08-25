@@ -98,3 +98,17 @@
   - インフラ
     - render (デフォルトがポスグレ)
     - GCP  https://cloud.google.com/?hl=ja (Iaas)
+
+
+   ⭐️技術検証によって使ったツール等（リアルタイムで位置情報取得）⭐️
+   - 言語
+    - Objective-C
+    - XML / Property List (plist)
+   -フレームワーク/SDK
+    - Google Maps SDK for iOS :GMSServices provideAPIKey: で API キーを設定。
+    - Google Places SDK for iOS : 近くの場所情報を扱う場合に利用。
+    - Apple Core Location : 端末の現在位置を取得するために利用。
+   - ツール
+    - Xcode
+    - ターミナル
+    - CocoaPods
